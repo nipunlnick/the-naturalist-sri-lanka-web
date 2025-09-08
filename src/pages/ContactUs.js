@@ -6,7 +6,7 @@ function ContactUs() {
             <main className="main-content">
                 <div className="container">
                     <div className="hero-section">
-                        <h1>Contact US</h1>
+                        <h1>Contact Us</h1>
                         <p className="subtitle">
                             Feel free to reach out to us for any inquiries or assistance.
                         </p>

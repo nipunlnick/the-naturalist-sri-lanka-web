@@ -1,19 +1,22 @@
 // src/pages/Camping.js
+
 import '../App.css';
+import Hero from '../components/Hero';
 import CommentForm from '../components/CommentForm';
+
+import campingBg from '../images/45.jpg';
 
 function Camping() {
     return (
         <div className="Camping-page">
             <main className="main-content">
-                <div className="container">
-                    <div className="hero-section">
-                        <h1>CAMPING</h1>
-                        <p className="subtitle">
-                            Experience the wilderness in comfort at our specially designed campsite
-                        </p>
-                    </div>
+                <Hero
+                    title="CAMPING"
+                    subtitle="Experience the wilderness in comfort at our specially designed campsite"
+                    backgroundImage={campingBg}
+                />
 
+                <div className="container">
                     <div className="content-section">
                         <div className="text-content">
                             <p>
@@ -57,12 +60,13 @@ function Camping() {
                         </div>
 
                         <div className="text-content">
-                            <h3>Dining Experience</h3>
+                            <h3>Living</h3>
                             <ul>
-                                <li>Under the star bonfire restaurant & bar for dinner</li>
-                                <li>Outdoor bar</li>
-                                <li>24 hrs coffee table</li>
-                                <li>Room service</li>
+                                <li>Laundry / Dry Cleaning</li>
+                                <li>Daily Housekeeping</li>
+                                <li>Postal Facility</li>
+                                <li>Library</li>
+                                <li>High-speed Internet USB mobile broadband stick</li>
                             </ul>
                         </div>
                     </div>
@@ -76,17 +80,16 @@ function Camping() {
                                 <li>Lockable wooden cabinet</li>
                             </ul>
                         </div>
-
                         <div className="text-content">
-                            <h3>Living</h3>
+                            <h3>Dining Experience</h3>
                             <ul>
-                                <li>Laundry / Dry Cleaning</li>
-                                <li>Daily Housekeeping</li>
-                                <li>Postal Facility</li>
-                                <li>Library</li>
-                                <li>High-speed Internet USB mobile broadband stick</li>
+                                <li>Under the star bonfire restaurant & bar for dinner</li>
+                                <li>Outdoor bar</li>
+                                <li>24 hrs coffee table</li>
+                                <li>Room service</li>
                             </ul>
                         </div>
+
                     </div>
 
                     <div className="content-section">

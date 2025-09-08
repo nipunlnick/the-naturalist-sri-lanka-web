@@ -1,3 +1,19 @@
+:root {
+  --primary-color: #1a5e9e;
+  --primary-dark: #12447c;
+  --background-color: #f9f7f2;
+  --text-color: #333;
+  --light-text: #666;
+  --white: #fff;
+  --border-color: #ddd;
+  --card-bg: #f5f5f5;
+  --accent-light: #a3c1d4;
+  --accent-dark: #7a9fbc;
+
+  --font-heading: 'Alegreya', serif;
+  --font-body: 'Roboto', sans-serif;
+}
+
 .App {
   text-align: center;
 }
@@ -14,14 +30,14 @@
 }
 
 .App-header {
-  background-color: #282c34;
+  background-color: var(--primary-color);
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   font-size: calc(10px + 2vmin);
-  color: white;
+  color: var(--white);
 }
 
 .App-link {
@@ -45,22 +61,22 @@
 }
 
 body {
-  font-family: 'Georgia', serif;
+  font-family: var(--font-body);
   line-height: 1.6;
-  color: #333;
-  background-color: #f9f7f2;
+  color: var(--text-color);
+  background-color: var(--background-color);
 }
 
 .container {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 0 20px;
+  padding: 20px 20px;
 }
 
 /* Header Styles */
 .header {
-  background-color: #2c5e1a;
-  color: white;
+  background-color: var(--primary-color);
+  color: var(--white);
   padding: 1rem 0;
   box-shadow: 0 2px 5px rgba(0,0,0,0.1);
 }
@@ -86,7 +102,7 @@ body {
 }
 
 .header nav ul li a {
-  color: white;
+  color: var(--white);
   text-decoration: none;
   transition: opacity 0.3s;
 }
@@ -95,28 +111,62 @@ body {
   opacity: 0.8;
 }
 
-/* Main Content Styles */
-.main-content {
-  padding: 2rem 0;
-}
 
-.hero-section {
+.hero {
+  position: relative;
+  height: 60vh;
+  min-height: 400px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
   text-align: center;
-  margin-bottom: 3rem;
-  padding: 2rem 0;
-  border-bottom: 1px solid #ddd;
 }
 
-.hero-section h1 {
-  font-size: 2.5rem;
-  color: #2c5e1a;
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  font-family: var(--font-heading);
   margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
 }
 
-.subtitle {
+.hero .subtitle {
+  font-size: 1.5rem;
   font-style: italic;
-  color: #666;
-  font-size: 1.1rem;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero {
+    height: 50vh;
+    min-height: 300px;
+  }
+  
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+  
+  .hero .subtitle {
+    font-size: 1.2rem;
+  }
 }
 
 .content-section {
@@ -139,7 +189,7 @@ body {
 .image-placeholder {
   flex: 1;
   min-width: 300px;
-  background: linear-gradient(135deg, #a3c1a3 0%, #7a9f7a 100%);
+  background: linear-gradient(135deg, var(--accent-light) 0%, var(--accent-dark) 100%);
   border-radius: 8px;
   display: flex;
   align-items: center;
@@ -148,7 +198,7 @@ body {
 }
 
 .image-content {
-  color: white;
+  color: var(--white);
   font-size: 1.5rem;
   text-align: center;
   opacity: 0.8;
@@ -156,7 +206,7 @@ body {
 
 /* Comment Section Styles */
 .comment-section {
-  background-color: white;
+  background-color: var(--white);
   padding: 2rem;
   border-radius: 8px;
   box-shadow: 0 2px 10px rgba(0,0,0,0.05);
@@ -164,17 +214,17 @@ body {
 }
 
 .comment-section h3 {
-  color: #2c5e1a;
+  color: var(--primary-color);
   margin-bottom: 1rem;
 }
 
 .comment-section p {
   margin-bottom: 1.5rem;
-  color: #666;
+  color: var(--light-text);
 }
 
 .comment-section a {
-  color: #2c5e1a;
+  color: var(--primary-color);
 }
 
 .form-group {
@@ -190,15 +240,15 @@ body {
 .form-group textarea {
   width: 100%;
   padding: 0.8rem;
-  border: 1px solid #ddd;
+  border: 1px solid var(--border-color);
   border-radius: 4px;
   min-height: 150px;
   font-family: inherit;
 }
 
 .submit-btn {
-  background-color: #2c5e1a;
-  color: white;
+  background-color: var(--primary-color);
+  color: var(--white);
   border: none;
   padding: 0.8rem 1.5rem;
   border-radius: 4px;
@@ -208,13 +258,13 @@ body {
 }
 
 .submit-btn:hover {
-  background-color: #1f4412;
+  background-color: var(--primary-dark);
 }
 
 /* Footer Styles */
 .footer {
-  background-color: #2c5e1a;
-  color: white;
+  background-color: var(--primary-color);
+  color: var(--white);
   padding: 2rem 0 1rem;
 }
 
@@ -245,8 +295,8 @@ body {
   display: inline-block;
   width: 40px;
   height: 40px;
-  background-color: white;
-  color: #2c5e1a;
+  background-color: var(--white);
+  color: var(--primary-color);
   border-radius: 50%;
   text-align: center;
   line-height: 40px;
@@ -263,6 +313,275 @@ body {
   text-align: center;
   padding-top: 1rem;
   border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+/* Additional Styles */
+.text-content ul {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+}
+
+.text-content li {
+  margin-bottom: 0.5rem;
+}
+
+.text-content h3 {
+  color: var(--primary-color);
+  margin: 1.5rem 0 1rem;
+  font-size: 1.3rem;
+}
+
+.note {
+  background-color: var(--card-bg);
+  padding: 1rem;
+  border-left: 4px solid var(--primary-color);
+  font-style: italic;
+  margin-top: 1rem;
+}
+
+.contact-info {
+  background-color: var(--background-color);
+  padding: 1rem;
+  border-radius: 4px;
+  margin-top: 1.5rem;
+}
+
+.Safari-page h4 {
+  color: var(--primary-color);
+  margin: 1rem 0 0.5rem;
+  font-size: 1.1rem;
+}
+
+.booking-partners {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 1rem 0;
+  padding: 1rem;
+  background-color: var(--background-color);
+  border-radius: 4px;
+}
+
+.booking-partners span {
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+.Tours-page h3 {
+  color: var(--primary-color);
+  margin: 1.5rem 0 1rem;
+  font-size: 1.3rem;
+  border-bottom: 2px solid var(--primary-color);
+  padding-bottom: 0.5rem;
+}
+
+.Tours-page ul {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+}
+
+.Tours-page li {
+  margin-bottom: 0.5rem;
+  position: relative;
+}
+
+.contact-info {
+  background-color: var(--background-color);
+  padding: 1rem;
+  border-radius: 4px;
+  margin-top: 1.5rem;
+  border-left: 4px solid var(--primary-color);
+}
+
+.Foodstuff-page h3 {
+  color: var(--primary-color);
+  margin: 1.5rem 0 1rem;
+  font-size: 1.3rem;
+  border-bottom: 2px solid var(--primary-color);
+  padding-bottom: 0.5rem;
+}
+
+.important-note {
+  background-color: var(--background-color);
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-left: 4px solid var(--primary-color);
+  margin: 1.5rem 0;
+}
+
+.important-note p {
+  margin: 0;
+  font-style: italic;
+  color: var(--text-color);
+}
+
+.Foodstuff-page .content-section {
+  margin-bottom: 2.5rem;
+}
+
+.WhyNaturalist-page h3 {
+  color: var(--primary-color);
+  margin: 1.5rem 0 1rem;
+  font-size: 1.3rem;
+  border-bottom: 2px solid var(--primary-color);
+  padding-bottom: 0.5rem;
+}
+
+.WhyNaturalist-page .content-section {
+  margin-bottom: 2.5rem;
+}
+
+.WhyNaturalist-page .text-content p {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.Rates-page h3 {
+  color: var(--primary-color);
+  margin: 1.5rem 0 1rem;
+  font-size: 1.3rem;
+  border-bottom: 2px solid var(--primary-color);
+  padding-bottom: 0.5rem;
+}
+
+.Rates-page h4 {
+  color: var(--primary-color);
+  margin: 1.5rem 0 0.5rem;
+  font-size: 1.1rem;
+}
+
+.rates-table {
+  margin: 1.5rem 0;
+  overflow-x: auto;
+}
+
+.rates-table table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--white);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.rates-table th, .rates-table td {
+  padding: 1rem;
+  text-align: center;
+  border: 1px solid var(--border-color);
+}
+
+.rates-table th {
+  background-color: var(--primary-color);
+  color: var(--white);
+  font-weight: normal;
+}
+
+.rates-table tr:nth-child(even) {
+  background-color: var(--background-color);
+}
+
+.rates-table tr:hover {
+  background-color: #f0ede4;
+}
+
+.child-policy {
+  background-color: var(--background-color);
+  padding: 1rem;
+  border-radius: 4px;
+  margin: 1.5rem 0;
+}
+
+.download-link {
+  color: var(--primary-color);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.download-link:hover {
+  text-decoration: underline;
+}
+
+.tagline {
+  font-style: italic;
+  color: var(--light-text);
+  margin-top: 1rem;
+  padding-left: 1rem;
+  border-left: 3px solid var(--primary-color);
+}
+
+.Blog-page h3 {
+  color: var(--primary-color);
+  margin: 1.5rem 0 1rem;
+  font-size: 1.3rem;
+  border-bottom: 2px solid var(--primary-color);
+  padding-bottom: 0.5rem;
+}
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.blog-card {
+  background-color: var(--white);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.blog-image .image-placeholder {
+  height: 200px;
+  border-radius: 0;
+}
+
+.blog-content {
+  padding: 1.5rem;
+}
+
+.blog-content h4 {
+  color: var(--primary-color);
+  margin: 0 0 1rem;
+  font-size: 1.2rem;
+  font-weight: normal;
+}
+
+.blog-content p {
+  margin-bottom: 1.5rem;
+  color: var(--light-text);
+  line-height: 1.6;
+}
+
+.read-more {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.read-more:hover {
+  text-decoration: underline;
+}
+
+.subscribe-form {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  max-width: 500px;
+}
+
+.email-input {
+  flex: 1;
+  padding: 0.8rem;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 1rem;
 }
 
 /* Responsive Design */
@@ -287,59 +606,12 @@ body {
   .footer-content {
     flex-direction: column;
   }
-
-  /* Add these styles to your existing App.css */
-
-.text-content ul {
-  margin: 1rem 0;
-  padding-left: 1.5rem;
-}
-
-.text-content li {
-  margin-bottom: 0.5rem;
-}
-
-.text-content h3 {
-  color: #2c5e1a;
-  margin: 1.5rem 0 1rem;
-  font-size: 1.3rem;
-}
-
-.note {
-  background-color: #f5f5f5;
-  padding: 1rem;
-  border-left: 4px solid #2c5e1a;
-  font-style: italic;
-  margin-top: 1rem;
-}
-
-.contact-info {
-  background-color: #f9f7f2;
-  padding: 1rem;
-  border-radius: 4px;
-  margin-top: 1.5rem;
-}
-
-/* Add these styles to your existing App.css for the Safari page */
-
-.Safari-page h4 {
-  color: #2c5e1a;
-  margin: 1rem 0 0.5rem;
-  font-size: 1.1rem;
-}
-
-.booking-partners {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  margin: 1rem 0;
-  padding: 1rem;
-  background-color: #f9f7f2;
-  border-radius: 4px;
-}
-
-.booking-partners span {
-  font-weight: bold;
-  color: #2c5e1a;
-}
+  
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .subscribe-form {
+    flex-direction: column;
+  }
 }

@@ -1,18 +1,21 @@
 // src/pages/About.js
 
 import '../App.css';
+import Hero from '../components/Hero';
+
+import aboutBg from '../images/45.jpg';
 
 function About() {
     return (
         <div className="About-page">
             <main className="main-content">
+                <Hero
+                    title="ABOUT US"
+                    subtitle="Learn more about our mission and the experiences we offer."
+                    backgroundImage={aboutBg}
+                />
+
                 <div className="container">
-                    <div className="hero-section">
-                        <h1>ABOUT US</h1>
-                        <p className="subtitle">
-                            Learn more about our mission and the experiences we offer.
-                        </p>
-                    </div>
 
                 </div>
             </main>

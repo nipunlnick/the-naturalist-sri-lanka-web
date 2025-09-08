@@ -1,19 +1,22 @@
 // src/pages/Safari.js
+
 import '../App.css';
+import Hero from '../components/Hero';
 import CommentForm from '../components/CommentForm';
+
+import safariBg from '../images/42937.jpg';
 
 function Safari() {
     return (
         <div className="Safari-page">
             <main className="main-content">
-                <div className="container">
-                    <div className="hero-section">
-                        <h1>SAFARIS</h1>
-                        <p className="subtitle">
-                            Experience the wild beauty of Sri Lanka through our curated safari adventures
-                        </p>
-                    </div>
+                <Hero
+                    title="SAFARIS"
+                    subtitle="Experience the wild beauty of Sri Lanka through our curated safari adventures"
+                    backgroundImage={safariBg}
+                />
 
+                <div className="container">
                     <div className="content-section">
                         <div className="text-content">
                             <h3>Major Activities</h3>
