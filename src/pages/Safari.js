@@ -3,20 +3,97 @@
 import '../App.css';
 import Hero from '../components/Hero';
 import CommentForm from '../components/CommentForm';
+import { FaLeaf, FaBinoculars, FaCampground, FaLandmark, FaMoon, FaCamera, FaGlobeAsia } from 'react-icons/fa';
 
 import safariBg from '../images/42937.jpg';
 
 function Safari() {
+    const safariActivities = [
+        {
+            title: "Agro Tourism",
+            description: "Experience traditional farming and local gastronomy",
+            icon: <FaLeaf />,
+            path: "/agro-tourism"
+        },
+        {
+            title: "Bird Watching",
+            description: "Discover 40% of Sri Lanka's avifauna",
+            icon: <FaBinoculars />,
+            path: "/bird-watching"
+        },
+        {
+            title: "Luxury Eco Tent",
+            description: "Exclusive accommodation in nature",
+            icon: <FaCampground />,
+            path: "/luxury-eco-tent"
+        },
+        {
+            title: "Local Culture Tours",
+            description: "Immerse in authentic Sri Lankan traditions",
+            icon: <FaLandmark />,
+            path: "/local-culture-tours"
+        },
+        {
+            title: "Night Safari",
+            description: "Nocturnal wildlife experiences",
+            icon: <FaMoon />,
+            path: "/night-safari"
+        },
+        {
+            title: "Photo Tours",
+            description: "Professional photography experiences",
+            icon: <FaCamera />,
+            path: "/photo-tours"
+        },
+        {
+            title: "Wild Sri Lanka Tour",
+            description: "7-day comprehensive wildlife journey",
+            icon: <FaGlobeAsia />,
+            path: "/wild-sri-lanka-tour"
+        }
+    ];
+
+    const handleCardClick = (path) => {
+        window.location.href = path;
+    };
+
     return (
         <div className="Safari-page">
             <main className="main-content">
                 <Hero
-                    title="SAFARIS"
+                    title="SAFARI"
                     subtitle="Experience the wild beauty of Sri Lanka through our curated safari adventures"
                     backgroundImage={safariBg}
                 />
 
                 <div className="container">
+                    <div className="content-section">
+                        <div className="text-content">
+                            <h3>Explore Our Safari Experiences</h3>
+                            <p>
+                                Discover a wide range of specialized safari activities and tours designed to
+                                provide unique wildlife and cultural experiences in Sri Lanka's wilderness.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div className="safari-activities-grid">
+                        {safariActivities.map((activity, index) => (
+                            <div
+                                key={index}
+                                className="safari-activity-card"
+                                onClick={() => handleCardClick(activity.path)}
+                            >
+                                <div className="activity-icon">
+                                    {activity.icon}
+                                </div>
+                                <h4>{activity.title}</h4>
+                                <p>{activity.description}</p>
+                                <div className="learn-more">Learn More →</div>
+                            </div>
+                        ))}
+                    </div>
+
                     <div className="content-section">
                         <div className="text-content">
                             <h3>Major Activities</h3>

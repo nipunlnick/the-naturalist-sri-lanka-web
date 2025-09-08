@@ -278,41 +278,66 @@ body {
 
 .footer-section {
   flex: 1;
-  min-width: 250px;
+  min-width: 0px;
+  margin-bottom: 20px;
 }
 
 .footer-section h3 {
+  font-size: 18px;
   margin-bottom: 1rem;
   font-size: 1.2rem;
 }
 
-.social-icons {
-  display: flex;
-  gap: 1rem;
-}
-
-.social-icon {
-  display: inline-block;
-  width: 40px;
-  height: 40px;
-  background-color: var(--white);
-  color: var(--primary-color);
-  border-radius: 50%;
-  text-align: center;
-  line-height: 40px;
-  font-weight: bold;
+.footer-section p {
+    line-height: 1.6;
+    margin-bottom: 15px;
 }
 
 .booking-partners {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .booking-row {
+    margin-top: 10px;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.booking-logo {
+    height: 30px;
+    width: auto;
+    filter: grayscale(100%) brightness(150%);
+    transition: all 0.3s ease;
+}
+
+.booking-logo:hover {
+    filter: grayscale(0%) brightness(100%);
+    transform: translateY(-2px);
 }
 
 .footer-bottom {
-  text-align: center;
-  padding-top: 1rem;
-  border-top: 1px solid rgba(255,255,255,0.2);
+    border-top: 1px solid #34495e;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+    }
+
+    .booking-row {
+        justify-content: center;
+    }
+    
+    .booking-partners {
+        justify-content: center;
+    }
 }
 
 /* Additional Styles */
@@ -614,4 +639,999 @@ body {
   .subscribe-form {
     flex-direction: column;
   }
+
+  .BirdWatching-page h3 {
+  color: var(--primary-color);
+  margin: 1.5rem 0 1rem;
+  font-size: 1.3rem;
+  border-bottom: 2px solid var(--primary-color);
+  padding-bottom: 0.5rem;
+}
+
+.BirdWatching-page h4 {
+  color: var(--primary-color);
+  margin: 1rem 0 0.5rem;
+  font-size: 1.1rem;
+}
+
+.BirdWatching-page ul {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+}
+
+.BirdWatching-page li {
+  margin-bottom: 0.5rem;
+  position: relative;
+}
+
+.location-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.location-item {
+  background-color: var(--background-color);
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-left: 4px solid var(--primary-color);
+}
+
+.location-item h4 {
+  margin-top: 0;
+  color: var(--primary-color);
+}
+
+.cta-section {
+  margin: 2rem 0;
+  text-align: center;
+}
+
+.cta-button {
+  display: inline-block;
+  background-color: var(--primary-color);
+  color: white;
+  padding: 1rem 2rem;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+  .cta-button:hover {
+    background-color: var(--primary-color)
+  }
+
+  @media (max-width: 768px) {
+    .location-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .LocalCultureTours-page h3 {
+  color: var(--primary-color);
+  margin: 1.5rem 0 1rem;
+  font-size: 1.3rem;
+  border-bottom: 2px solid var(--primary-color);
+  padding-bottom: 0.5rem;
+  }
+
+  .LocalCultureTours-page h4 {
+    color: var(--primary-color);
+    margin: 1rem 0 0.5rem;
+    font-size: 1.1rem;
+  }
+
+  .LocalCultureTours-page ul {
+    margin: 1rem 0;
+    padding-left: 1.5rem;
+  }
+
+  .LocalCultureTours-page li {
+    margin-bottom: 0.5rem;
+    position: relative;
+  }
+
+  .experience-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+  }
+
+  .experience-item {
+    background-color: var(--background-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary-color);
+  }
+
+  .experience-item h4 {
+    margin-top: 0;
+    color: var(--primary-color);
+  }
+
+  .cta-section {
+    margin: 2rem 0;
+    text-align: center;
+  }
+
+  .cta-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+  }
+
+  .cta-button:hover {
+    background-color: var(--primary-dark);
+  }
+
+  .recommendation-note {
+    text-align: center;
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background-color: #f5f5f5;
+    border-radius: 4px;
+    font-style: italic;
+  }
+
+  @media (max-width: 768px) {
+    .experience-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .LuxuryEliteEcoTent-page h3 {
+    color: var(--primary-color);
+    margin: 1.5rem 0 1rem;
+    font-size: 1.3rem;
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 0.5rem;
+  }
+
+  .LuxuryEliteEcoTent-page h4 {
+    color: var(--primary-color);
+    margin: 1rem 0 0.5rem;
+    font-size: 1.1rem;
+  }
+
+  .LuxuryEliteEcoTent-page ul {
+    margin: 1rem 0;
+    padding-left: 1.5rem;
+  }
+
+  .LuxuryEliteEcoTent-page li {
+    margin-bottom: 0.5rem;
+    position: relative;
+  }
+
+  .rates-table {
+    margin: 1.5rem 0;
+    overflow-x: auto;
+  }
+
+  .rates-table table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  }
+
+  .rates-table th, .rates-table td {
+    padding: 1rem;
+    text-align: center;
+    border: 1px solid #ddd;
+  }
+
+  .rates-table th {
+    background-color: var(--primary-color);
+    color: white;
+    font-weight: normal;
+  }
+
+  .rates-table tr:nth-child(even) {
+    background-color: var(--background-color);
+  }
+
+  .rates-table tr:hover {
+    background-color: #f0ede4;
+  }
+
+  .price-note {
+    background-color: var(--background-color);
+    padding: 1rem;
+    border-radius: 4px;
+    margin: 1.5rem 0;
+    font-style: italic;
+  }
+
+  .included-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+  }
+
+  .included-item {
+    background-color: var(--background-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary-color);
+  }
+
+  .included-item h4 {
+    margin-top: 0;
+    color: var(--primary-color);
+  }
+
+  .cta-section {
+    margin: 2rem 0;
+    text-align: center;
+  }
+
+  .cta-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    margin-bottom: 1rem;
+  }
+
+  .cta-button:hover {
+    background-color: var(--primary-dark);
+  }
+
+  .booking-note {
+    color: #666;
+    font-style: italic;
+  }
+
+  @media (max-width: 768px) {
+    .included-grid {
+      grid-template-columns: 1fr;
+    }
+    
+    .rates-table {
+      font-size: 0.9rem;
+    }
+  }
+
+  .PhotoTours-page h3 {
+    color: var(--primary-color);
+    margin: 1.5rem 0 1rem;
+    font-size: 1.3rem;
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 0.5rem;
+  }
+
+  .PhotoTours-page h4 {
+    color: var(--primary-color);
+    margin: 1rem 0 0.5rem;
+    font-size: 1.1rem;
+  }
+
+  .PhotoTours-page ul {
+    margin: 1rem 0;
+    padding-left: 1.5rem;
+  }
+
+  .PhotoTours-page li {
+    margin-bottom: 0.5rem;
+    position: relative;
+  }
+
+  .tour-packages {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+  }
+
+  .package-item {
+    background-color: var(--background-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary-color);
+  }
+
+  .package-item h4 {
+    margin-top: 0;
+    color: var(--primary-color);
+  }
+
+  .package-item ul {
+    margin: 1rem 0;
+    padding-left: 1.5rem;
+  }
+
+  .package-item li {
+    margin-bottom: 0.5rem;
+  }
+
+  .included-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+  }
+
+  .feature-item {
+    background-color: var(--background-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+  }
+
+  .feature-item h4 {
+    margin-top: 0;
+    color: var(--primary-color);
+  }
+
+  .cta-section {
+    margin: 2rem 0;
+    text-align: center;
+  }
+
+  .cta-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    margin-bottom: 1rem;
+  }
+
+  .cta-button:hover {
+    background-color: var(--primary-dark);
+  }
+
+  .booking-note {
+    color: #666;
+    font-style: italic;
+  }
+
+  @media (max-width: 768px) {
+    .tour-packages,
+    .included-features {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .NightSafari-page h3 {
+    color: var(--primary-color);
+    margin: 1.5rem 0 1rem;
+    font-size: 1.3rem;
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 0.5rem;
+  }
+
+  .NightSafari-page h4 {
+    color: var(--primary-color);
+    margin: 1rem 0 0.5rem;
+    font-size: 1.1rem;
+  }
+
+  .NightSafari-page ul {
+    margin: 1rem 0;
+    padding-left: 1.5rem;
+  }
+
+  .NightSafari-page li {
+    margin-bottom: 0.5rem;
+    position: relative;
+  }
+
+  .wildlife-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+  }
+
+  .wildlife-item {
+    background-color: var(--background-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary-color);
+  }
+
+  .wildlife-item h4 {
+    margin-top: 0;
+    color: var(--primary-color);
+  }
+
+  .safari-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+  }
+
+  .info-item {
+    background-color: var(--background-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+  }
+
+  .info-item h4 {
+    margin-top: 0;
+    color: var(--primary-color);
+  }
+
+  .cta-section {
+    margin: 2rem 0;
+    text-align: center;
+  }
+
+  .cta-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    margin-bottom: 1rem;
+  }
+
+  .cta-button:hover {
+    background-color: var(--primary-dark);
+  }
+
+  .booking-note {
+    color: #666;
+    font-style: italic;
+  }
+
+  @media (max-width: 768px) {
+    .wildlife-grid,
+    .safari-info {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* Dark theme adjustments for night safari */
+  .NightSafari-page .hero-section {
+    background-color: var(--primary-dark);
+  }
+
+  .NightSafari-page .hero-section h1 {
+    color: #ffffff;
+  }
+
+  .NightSafari-page .hero-section .subtitle {
+    color: #cccccc;
+  }
+
+  .WildSLTour-page h3 {
+    color: var(--primary-color);
+    margin: 1.5rem 0 1rem;
+    font-size: 1.3rem;
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 0.5rem;
+  }
+
+  .WildSLTour-page h4 {
+    color: var(--primary-color);
+    margin: 1rem 0 0.5rem;
+    font-size: 1.1rem;
+  }
+
+  .WildSLTour-page ul {
+    margin: 1rem 0;
+    padding-left: 1.5rem;
+  }
+
+  .WildSLTour-page li {
+    margin-bottom: 0.5rem;
+    position: relative;
+  }
+
+  .highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+  }
+
+  .highlight-item {
+    background-color: var(--background-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary-color);
+  }
+
+  .highlight-item h4 {
+    margin-top: 0;
+    color: var(--primary-color);
+  }
+
+  .itinerary {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin: 1.5rem 0;
+  }
+
+  .day-item {
+    background-color: var(--background-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary-color);
+  }
+
+  .day-item h4 {
+    margin-top: 0;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+  }
+
+  .included-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin: 1.5rem 0;
+  }
+
+  .feature-column {
+    background-color: var(--background-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+  }
+
+  .feature-column h4 {
+    margin-top: 0;
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 0.5rem;
+  }
+
+  .feature-column ul {
+    margin: 1rem 0;
+    padding-left: 1rem;
+  }
+
+  .feature-column li {
+    margin-bottom: 0.5rem;
+  }
+
+  .specs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+  }
+
+  .spec-item {
+    background-color: var(--background-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+  }
+
+  .spec-item h4 {
+    margin-top: 0;
+    color: var(--primary-color);
+    font-size: 1rem;
+  }
+
+  .spec-item p {
+    margin: 0.5rem 0 0;
+    font-weight: bold;
+  }
+
+  .cta-section {
+    margin: 2rem 0;
+    text-align: center;
+  }
+
+  .cta-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    margin-bottom: 1rem;
+  }
+
+  .cta-button:hover {
+    background-color: var(--primary-dark);
+  }
+
+  .booking-note {
+    color: #666;
+    font-style: italic;
+  }
+
+  @media (max-width: 768px) {
+    .highlights-grid,
+    .included-features,
+    .specs-grid {
+      grid-template-columns: 1fr;
+    }
+    
+    .itinerary {
+      gap: 1rem;
+    }
+  }
+
+  .AgroTourism-page h3 {
+    color: var(--primary-color);
+    margin: 1.5rem 0 1rem;
+    font-size: 1.3rem;
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 0.5rem;
+  }
+
+  .AgroTourism-page h4 {
+    color: var(--primary-color);
+    margin: 1rem 0 0.5rem;
+    font-size: 1.1rem;
+  }
+
+  .AgroTourism-page ul {
+    margin: 1rem 0;
+    padding-left: 1.5rem;
+  }
+
+  .AgroTourism-page li {
+    margin-bottom: 0.5rem;
+    position: relative;
+  }
+
+  .experience-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+  }
+
+  .experience-item {
+    background-color: var(--background-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary-color);
+  }
+
+  .experience-item h4 {
+    margin-top: 0;
+    color: var(--primary-color);
+  }
+
+  .experience-item ul {
+    margin: 1rem 0;
+    padding-left: 1rem;
+  }
+
+  .experience-item li {
+    margin-bottom: 0.5rem;
+  }
+
+  .activities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+  }
+
+  .activity-item {
+    background-color: var(--background-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+  }
+
+  .activity-item h4 {
+    margin-top: 0;
+    color: var(--primary-color);
+  }
+
+  .seasons-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+  }
+
+  .season-item {
+    background-color: var(--background-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+  }
+
+  .season-item h4 {
+    margin-top: 0;
+    color: var(--primary-color);
+  }
+
+  .cta-section {
+    margin: 2rem 0;
+    text-align: center;
+  }
+
+  .cta-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    margin-bottom: 1rem;
+  }
+
+  .cta-button:hover {
+    background-color: var(--primary-dark);
+  }
+
+  .booking-note {
+    color: #666;
+    font-style: italic;
+  }
+
+  @media (max-width: 768px) {
+    .experience-grid,
+    .activities-grid,
+    .seasons-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .BirdsChecklist-page h3 {
+    color: var(--primary-color);
+    margin: 1.5rem 0 1rem;
+    font-size: 1.3rem;
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 0.5rem;
+  }
+
+  .BirdsChecklist-page h4 {
+    color: var(--primary-color);
+    margin: 1.5rem 0 1rem;
+    font-size: 1.1rem;
+  }
+
+  .legend {
+    background-color: var(--background-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin: 1.5rem 0;
+    border-left: 4px solid var(--primary-color);
+  }
+
+  .legend ul {
+    margin: 1rem 0 0;
+    padding-left: 1rem;
+  }
+
+  .legend li {
+    margin-bottom: 0.5rem;
+  }
+
+  .bird-category {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    background-color: var(--background-color);
+    border-radius: 8px;
+  }
+
+  .bird-category h4 {
+    margin-top: 0;
+    color: var(--primary-color);
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 0.5rem;
+  }
+
+  .bird-list {
+    margin: 1rem 0;
+  }
+
+  .bird-item {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    align-items: center;
+  }
+
+  .bird-number {
+    font-weight: bold;
+    margin-right: 0.5rem;
+    min-width: 2rem;
+  }
+
+  .bird-item em {
+    font-style: italic;
+    margin: 0 0.5rem;
+    color: #555;
+  }
+
+  .status {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 0.2rem 0.5rem;
+    border-radius: 3px;
+    font-size: 0.8rem;
+    margin-left: auto;
+  }
+
+  .status.endemic {
+    background-color: #c44d34;
+  }
+
+  .download-section {
+    background-color: var(--background-color);
+    padding: 2rem;
+    border-radius: 8px;
+    margin: 2rem 0;
+    text-align: center;
+    border-left: 4px solid var(--primary-color);
+  }
+
+  .download-btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 0.8rem 1.5rem;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 1rem;
+    transition: background-color 0.3s ease;
+  }
+
+  .download-btn:hover {
+    background-color: var(--primary-dark);
+  }
+
+  .tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+  }
+
+  .tip-item {
+    background-color: var(--background-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+  }
+
+  .tip-item h4 {
+    margin-top: 0;
+    color: var(--primary-color);
+  }
+
+  .cta-section {
+    margin: 2rem 0;
+    text-align: center;
+  }
+
+  .cta-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+  }
+
+  .cta-button:hover {
+    background-color: var(--primary-dark);
+  }
+
+  @media (max-width: 768px) {
+    .tips-grid {
+      grid-template-columns: 1fr;
+    }
+    
+    .bird-item {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+    
+    .status {
+      margin-left: 0;
+    }
+  }
+
+  .safari-activities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin: 3rem 0;
+  }
+
+  .safari-activity-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+  }
+
+  .safari-activity-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+    border-color: var(--primary-color);
+  }
+
+  .activity-icon {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1.5rem;
+    background: linear-gradient(135deg, #f0f7ee 0%, #e0eddd 100%);
+    border-radius: 50%;
+    padding: 1rem;
+  }
+
+  .safari-activity-card h4 {
+    color: var(--primary-color);
+    margin: 1rem 0;
+    font-size: 1.2rem;
+    font-weight: 600;
+  }
+
+  .safari-activity-card p {
+    color: #666;
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+  }
+
+  .learn-more {
+    color: var(--primary-color);
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+  }
+
+  .safari-activity-card:hover .learn-more {
+    color: var(--primary-dark);
+  }
+
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .safari-activities-grid {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+    
+    .safari-activity-card {
+      padding: 1.5rem;
+    }
+    
+    .activity-icon {
+      width: 60px;
+      height: 60px;
+      font-size: 2rem;
+    }
+  }
+
 }

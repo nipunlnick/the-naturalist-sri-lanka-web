@@ -1,18 +1,22 @@
 // src/pages/Rates.js
+
 import '../App.css';
+import Hero from '../components/Hero';
 import CommentForm from '../components/CommentForm';
+
+import ratesBg from '../images/45.jpg';
 
 function Rates() {
     return (
         <div className="Rates-page">
             <main className="main-content">
+                <Hero
+                    title="RATES"
+                    subtitle="Book our Yala Campsite and plan your Sri Lankan adventure with us"
+                    backgroundImage={ratesBg}
+                />
+
                 <div className="container">
-                    <div className="hero-section">
-                        <h1>RATES</h1>
-                        <p className="subtitle">
-                            Book our Yala Campsite and plan your Sri Lankan adventure with us
-                        </p>
-                    </div>
 
                     <div className="content-section">
                         <div className="text-content">
