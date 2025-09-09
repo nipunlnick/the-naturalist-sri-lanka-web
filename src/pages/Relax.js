@@ -1,20 +1,21 @@
 // src/pages/Relax.js
 
 import '../App.css';
+import Hero from '../components/Hero';
 import CommentForm from '../components/CommentForm';
+
+import relaxBg from '../images/2147683139.jpg';
 
 function Relax() {
     return (
         <div className="Relax-page">
             <main className="main-content">
+                <Hero
+                    title="RELAXING & READING BOOKS"
+                    subtitle="Grab a book while you enjoy tasty local herbal drinks/pitch/porridge:"
+                    backgroundImage={relaxBg}
+                />
                 <div className="container">
-                    <div className="hero-section">
-                        <h1>RELAXING & READING BOOKS</h1>
-                        <p className="subtitle">
-                            Grab a book while you enjoy tasty local herbal drinks/pitch/porridge:
-                            Yala Sefari – Block II (Relaxing & Reading Books)
-                        </p>
-                    </div>
 
                     <div className="content-section">
                         <div className="text-content">

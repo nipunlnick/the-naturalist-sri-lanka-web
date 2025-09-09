@@ -1,18 +1,20 @@
 // src/pages/BirdWatching.js
 import '../App.css';
+import Hero from '../components/Hero';
 import CommentForm from '../components/CommentForm';
+
+import birdWatchingBg from '../images/2147683139.jpg';
 
 function BirdWatching() {
     return (
         <div className="BirdWatching-page">
             <main className="main-content">
+                <Hero
+                    title="BIRD WATCHING"
+                    subtitle="Discover the incredible diversity of Sri Lanka's avifauna"
+                    backgroundImage={birdWatchingBg}
+                />
                 <div className="container">
-                    <div className="hero-section">
-                        <h1>BIRD WATCHING</h1>
-                        <p className="subtitle">
-                            Discover the incredible diversity of Sri Lanka's avifauna
-                        </p>
-                    </div>
 
                     <div className="content-section">
                         <div className="text-content">

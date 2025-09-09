@@ -1,18 +1,20 @@
 // src/pages/NightSafari.js
 import '../App.css';
+import Hero from '../components/Hero';
 import CommentForm from '../components/CommentForm';
+
+import nightSafariBg from '../images/2147683139.jpg';
 
 function NightSafari() {
     return (
         <div className="NightSafari-page">
             <main className="main-content">
+                <Hero
+                    title="NIGHT SAFARI"
+                    subtitle="Discover the mysterious world of nocturnal wildlife in Yala National Park"
+                    backgroundImage={nightSafariBg}
+                />
                 <div className="container">
-                    <div className="hero-section">
-                        <h1>NIGHT SAFARI</h1>
-                        <p className="subtitle">
-                            Discover the mysterious world of nocturnal wildlife in Yala National Park
-                        </p>
-                    </div>
 
                     <div className="content-section">
                         <div className="text-content">

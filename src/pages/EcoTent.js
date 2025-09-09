@@ -1,18 +1,20 @@
 // src/pages/EcoTent.js
 import '../App.css';
+import Hero from '../components/Hero';
 import CommentForm from '../components/CommentForm';
+
+import ecoTentBg from '../images/2147683139.jpg';
 
 function EcoTent() {
     return (
         <div className="EcoTent-page">
             <main className="main-content">
+                <Hero
+                    title="LUXURY ELITE ECO-TENT"
+                    subtitle="Our most exclusive accommodation option, blending luxury with nature"
+                    backgroundImage={ecoTentBg}
+                />
                 <div className="container">
-                    <div className="hero-section">
-                        <h1>LUXURY ELITE ECO-TENT</h1>
-                        <p className="subtitle">
-                            Our most exclusive accommodation option, blending luxury with nature
-                        </p>
-                    </div>
 
                     <div className="content-section">
                         <div className="text-content">

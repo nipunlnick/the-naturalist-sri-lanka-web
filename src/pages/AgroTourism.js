@@ -1,18 +1,20 @@
 // src/pages/AgroTourism.js
 import '../App.css';
+import Hero from '../components/Hero';
 import CommentForm from '../components/CommentForm';
+
+import agroTourismBg from '../images/2147683139.jpg';
 
 function AgroTourism() {
     return (
         <div className="AgroTourism-page">
             <main className="main-content">
+                <Hero
+                    title="AGRO TOURISM"
+                    subtitle="Experience authentic Sri Lankan farming, local gastronomy, and island customs"
+                    backgroundImage={agroTourismBg}
+                />
                 <div className="container">
-                    <div className="hero-section">
-                        <h1>AGRO TOURISM</h1>
-                        <p className="subtitle">
-                            Experience authentic Sri Lankan farming, local gastronomy, and island customs
-                        </p>
-                    </div>
 
                     <div className="content-section">
                         <div className="text-content">

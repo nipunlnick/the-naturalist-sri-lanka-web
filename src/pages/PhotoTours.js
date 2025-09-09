@@ -1,18 +1,20 @@
 // src/pages/PhotoTours.js
 import '../App.css';
+import Hero from '../components/Hero';
 import CommentForm from '../components/CommentForm';
+
+import photoTourBg from '../images/2147683139.jpg';
 
 function PhotoTours() {
     return (
         <div className="PhotoTours-page">
             <main className="main-content">
+                <Hero
+                    title="PHOTO TOURS"
+                    subtitle="Welcome to the world of photography in Sri Lanka's most picturesque landscapes"
+                    backgroundImage={photoTourBg}
+                />
                 <div className="container">
-                    <div className="hero-section">
-                        <h1>PHOTO TOURS</h1>
-                        <p className="subtitle">
-                            Welcome to the world of photography in Sri Lanka's most picturesque landscapes
-                        </p>
-                    </div>
 
                     <div className="content-section">
                         <div className="text-content">

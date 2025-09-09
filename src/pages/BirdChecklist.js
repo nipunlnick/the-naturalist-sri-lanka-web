@@ -1,18 +1,20 @@
 // src/pages/BirdsChecklist.js
 import '../App.css';
+import Hero from '../components/Hero';
 import CommentForm from '../components/CommentForm';
+
+import birdsChecklistBg from '../images/2147683139.jpg';
 
 function BirdsChecklist() {
     return (
         <div className="BirdsChecklist-page">
             <main className="main-content">
+                <Hero
+                    title="CHECKLIST OF BIRDS AROUND THE CAMP"
+                    subtitle="Discover the diverse avian species that inhabit the areas surrounding our camp"
+                    backgroundImage={birdsChecklistBg}
+                />
                 <div className="container">
-                    <div className="hero-section">
-                        <h1>CHECKLIST OF BIRDS AROUND THE CAMP</h1>
-                        <p className="subtitle">
-                            Discover the diverse avian species that inhabit the areas surrounding our camp
-                        </p>
-                    </div>
 
                     <div className="content-section">
                         <div className="text-content">
