@@ -120,11 +120,6 @@ body {
   flex-wrap: wrap;
 }
 
-.text-content, .image-placeholder {
-  flex: 1;
-  min-width: 300px;
-}
-
 .text-content p {
   margin-bottom: 1rem;
   font-size: 1.1rem;
@@ -144,6 +139,10 @@ body {
   font-size: 1.5rem;
   text-align: center;
   opacity: 0.8;
+}
+
+.Highlights-content ol {
+  padding-left: 2rem;
 }
 
 /* Common Page Styles */
@@ -556,8 +555,9 @@ body {
   align-items: flex-start;
 }
 
-.text-content {
+.text-content, .Highlights-content {
   flex: 2;
+  min-width: 300px;
 }
 
 .text-content h3 {
@@ -637,6 +637,39 @@ body {
 
 .page-image:hover {
   transform: scale(1.02);
+}
+
+.audio-downloads {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.audio-item {
+    background-color: #f9f9f9;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.audio-item h4 {
+    margin-top: 0;
+    color: #2c5aa0;
+}
+
+.download-btn {
+    background-color: #2c5aa0;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.download-btn:hover {
+    background-color: #1e3d6f;
 }
 
 /* Responsive Design */
@@ -726,6 +759,10 @@ body {
     gap: 1.5rem;
     align-items: flex-end;
   }
+
+  .audio-downloads {
+        grid-template-columns: 1fr;
+    }
 }
 
 /* App Specific Styles */
