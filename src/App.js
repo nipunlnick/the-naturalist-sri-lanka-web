@@ -14,6 +14,7 @@ import Foodstuff from './pages/Foodstuff';
 import Footer from './components/Footer';
 import Gallery from './pages/Gallery';
 import Header from './components/Header'
+import Home from './pages/Home';
 import LocalCulture from './pages/LocalCulture';
 import NightSafari from './pages/NightSafari';
 import PhotoTours from './pages/PhotoTours';
@@ -40,6 +41,7 @@ export default function App() {
         <Route path="/eco-tent" element={<EcoTent />} />
         <Route path="/foodstuff" element={<Foodstuff />} />
         <Route path="/gallery" element={<Gallery />} />
+        <Route path="/" element={<Home />} />
         <Route path="/local-culture-tours" element={<LocalCulture />} />
         <Route path="/night-safari" element={<NightSafari />} />
         <Route path="/photo-tours" element={<PhotoTours />} />

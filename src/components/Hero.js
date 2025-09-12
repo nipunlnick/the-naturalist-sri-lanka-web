@@ -1,6 +1,5 @@
 // src/components/Hero.js
 
-import React from 'react';
 import '../App.css';
 
 function Hero({ title, subtitle, backgroundImage }) {
