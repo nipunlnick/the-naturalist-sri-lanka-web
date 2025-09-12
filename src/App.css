@@ -429,8 +429,8 @@ body {
 
 /* Bird Checklist Specific */
 .bird-category {
-  margin: 2rem 0;
-  padding: 1.5rem;
+  margin: 1rem 10rem;
+  padding: 1rem;
   background-color: var(--background-color);
   border-radius: 8px;
 }
@@ -616,6 +616,27 @@ body {
 
 .back-button:hover {
   background-color: var(--primary-dark);
+}
+
+.image-content {
+  flex: 2;
+  display: flex;
+  align-items: center;
+}
+
+.page-image {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  object-fit: cover;
+  contain: content;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.page-image:hover {
+  transform: scale(1.02);
 }
 
 /* Responsive Design */

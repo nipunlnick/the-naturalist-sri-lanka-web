@@ -4,7 +4,8 @@ import '../App.css';
 import Hero from '../components/Hero';
 import CommentForm from '../components/CommentForm';
 
-import campingBg from '../images/45.jpg';
+import campingBg from '../images/CampingInYala.png';
+import campLocation from '../images/location.png';
 
 function Camping() {
     return (
@@ -34,12 +35,6 @@ function Camping() {
                                 However, it does have limited solar and battery power with a back-up generator. To deter wild animals, there
                                 is a partial electrified fence along the boundary of the Naturalist Camp Site.
                             </p>
-                        </div>
-
-                        <div className="image-placeholder">
-                            <div className="image-content">
-                                <span>Camping Site View</span>
-                            </div>
                         </div>
                     </div>
 
@@ -120,10 +115,12 @@ function Camping() {
                             </p>
                         </div>
 
-                        <div className="image-placeholder">
-                            <div className="image-content">
-                                <span>Location Map</span>
-                            </div>
+                        <div className="image-content">
+                            <img
+                                src={campLocation}
+                                alt="Camp Location"
+                                className="page-image"
+                            />
                         </div>
                     </div>
 

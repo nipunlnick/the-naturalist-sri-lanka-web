@@ -69,11 +69,7 @@ function Safari() {
                 <div className="container">
                     <div className="content-section">
                         <div className="text-content">
-                            <h3>Explore Our Safari Experiences</h3>
-                            <p>
-                                Discover a wide range of specialized safari activities and tours designed to
-                                provide unique wildlife and cultural experiences in Sri Lanka's wilderness.
-                            </p>
+                            <h3>Major Activities</h3>
                         </div>
                     </div>
 
@@ -96,84 +92,52 @@ function Safari() {
 
                     <div className="content-section">
                         <div className="text-content">
-                            <h3>Major Activities</h3>
-                            <p>
-                                Explore the diverse wildlife and natural wonders of Sri Lanka's national parks
-                                through our expertly guided safari experiences.
-                            </p>
-                            <div className="image-placeholder">
-                                <div className="image-content">
-                                    <span>Safari Adventure</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div className="image-placeholder">
-                            <div className="image-content">
-                                <span>Wildlife Photography</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div className="content-section">
-                        <div className="text-content">
                             <h3>Other Activities</h3>
                             <h4>Canoeing for Wild Flowers & Situlpawwa Religious Tour</h4>
                             <p>
-                                The water reserves in the neighbourhood of the camp are venues for colourful aquatic flowers.
-                                Plucking these flowers onboard a canoe and selling them in front of ancient Buddhist Temples
-                                is a means of living for these villagers.
-                            </p>
-                            <p>
-                                You can accompany them onboard a canoe on their journey in the water reserves and take part
-                                in plucking flowers. The flowers thus plucked would be brought to Situlpawwa Temple for offering.
-                                Situlpawwa rock temple with a history of over 2200 years is one of the significant Buddhist sites
-                                inside the Yala National Park built in the 2nd century BC. When you are on top of the rock you
-                                could see the entire national park and the Indian Ocean.
+                                The water reserves in the neighbourhood of the camp are
+                                venues for colourful aquatic flowers. Plucking these flowers
+                                onboard a canoe and selling them in front of ancient Buddhist
+                                Temples is a means of living of these villagers. You can
+                                accompany them onboard a canoe on their journey in the water
+                                reserves and take part in plucking flowers.
+                                The flowers thus
+                                plucked would be brought to Sithulpawwa Temple for offering.
+                                Sithulpawwa rock temple with a history of over 2200 years is
+                                one of the significant Buddhist site inside the Yala National Park
+                                built in the 2nd century BC. When you are on top of the rock you
+                                could see the entire national park and the Indian ocean.
                             </p>
                         </div>
 
-                        <div className="image-placeholder">
-                            <div className="image-content">
-                                <span>Canoeing Experience</span>
-                            </div>
-                        </div>
                     </div>
 
                     <div className="content-section">
                         <div className="text-content">
                             <h3>For Kids</h3>
-                            <h4>Pottery Making and Painting</h4>
+                            <h4>Pottery Making and Painting:</h4>
                             <p>
-                                Pottery is a traditional industry of the local community that they have been engaged in for centuries.
-                                This is an art which some people do as a leisure time activity. These pots are made into different
-                                shapes and painted colourfully.
+                                Pottery is a traditional industry of the local community that they
+                                have been engaged in for centuries. This is an art which some
+                                people do as a leisure time activity. These pots are made in to
+                                different shapes and painted colorfully.
+                                These villagers are generous and take pride in teaching you their industry. Children
+                                would love to join in shaping and painting the pots.
                             </p>
-                            <p>
-                                These villagers are generous and take pride in teaching you their industry. Children would love
-                                to join in shaping and painting the pots.
-                            </p>
-                        </div>
-
-                        <div className="image-placeholder">
-                            <div className="image-content">
-                                <span>Pottery Workshop</span>
-                            </div>
                         </div>
                     </div>
 
                     <div className="content-section">
                         <div className="text-content">
-                            <h3>Booking Information</h3>
+                            <h3>On Request</h3>
                             <p>
-                                Book your safari adventure through our trusted partners:
+                                1. Scuba Diving
                             </p>
-                            <div className="booking-partners">
-                                <span>Booking.com</span>
-                                <span>agoda.com</span>
-                            </div>
                             <p>
-                                For special requests or custom packages, please contact us directly.
+                                2. Wading at Bundala NP
+                            </p>
+                            <p>
+                                3. Whales & Dolphin Watching - Mirissa
                             </p>
                         </div>
                     </div>

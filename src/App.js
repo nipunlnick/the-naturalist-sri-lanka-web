@@ -46,7 +46,7 @@ export default function App() {
         <Route path="/blog" element={<Blog />} />
         <Route path="/camping" element={<Camping />} />
         <Route path="/contact" element={<ContactUs />} />
-        <Route path="/eco-tent" element={<EcoTent />} />
+        <Route path="/luxury-eco-tent" element={<EcoTent />} />
         <Route path="/foodstuff" element={<Foodstuff />} />
         <Route path="/gallery" element={<Gallery />} />
         <Route path="/" element={<Home />} />

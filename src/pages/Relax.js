@@ -4,7 +4,7 @@ import '../App.css';
 import Hero from '../components/Hero';
 import CommentForm from '../components/CommentForm';
 
-import relaxBg from '../images/2147683139.jpg';
+import relaxBg from '../images/relax.png';
 
 function Relax() {
     return (
@@ -12,7 +12,7 @@ function Relax() {
             <main className="main-content">
                 <Hero
                     title="RELAXING & READING BOOKS"
-                    subtitle="Grab a book while you enjoy tasty local herbal drinks/pitch/porridge:"
+                    subtitle="Grab a book while you enjoy tasty local herbal drinks"
                     backgroundImage={relaxBg}
                 />
                 <div className="container">
@@ -27,12 +27,6 @@ function Relax() {
                                 most rich and quiet places on earth. Under the shade of a widely spread tree by the side of
                                 a river is an ideal setting for a reader.
                             </p>
-                        </div>
-
-                        <div className="image-placeholder">
-                            <div className="image-content">
-                                <span>Nature Reading Spot</span>
-                            </div>
                         </div>
                     </div>
 
