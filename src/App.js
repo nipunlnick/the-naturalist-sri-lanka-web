@@ -25,6 +25,14 @@ import Tours from './pages/Tours';
 import WhyNaturalist from './pages/WhyNaturalist';
 import WildSLTour from './pages/WildSLTour';
 
+import DuskyArchOfHeaven from "./pages/DuskyArchOfHeaven";
+import KingdomAmongTheHills from "./pages/KingdomAmongTheHills";
+import LordHorton from "./pages/LordHorton";
+import TheLeopardAtTopawewa from "./pages/TheLeopardAtTopawewa";
+import ThePearlOfTheIndianOcean from "./pages/ThePearlOfTheIndianOcean";
+import TheSacredSummit from "./pages/TheSacredSummit";
+
+
 export default function App() {
   return (
     <Router>
@@ -51,6 +59,13 @@ export default function App() {
         <Route path="/tours" element={<Tours />} />
         <Route path="/why-naturalist" element={<WhyNaturalist />} />
         <Route path="/wild-sri-lanka-tours" element={<WildSLTour />} />
+
+        <Route path="/blog/dusky-arch-of-heaven" element={<DuskyArchOfHeaven />} />
+        <Route path="/blog/kingdom-among-the-hills" element={<KingdomAmongTheHills />} />
+        <Route path="/blog/lord-horton" element={<LordHorton />} />
+        <Route path="/blog/the-leopard-at-topawewa" element={<TheLeopardAtTopawewa />} />
+        <Route path="/blog/the-pearl-of-the-indian-ocean" element={<ThePearlOfTheIndianOcean />} />
+        <Route path="/blog/the-sacred-summit" element={<TheSacredSummit />} />
       </Routes>
       <Footer />
     </Router>
