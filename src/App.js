@@ -9,6 +9,7 @@ import BirdWatching from './pages/BirdWatching';
 import Blog from "./pages/Blog";
 import Camping from './pages/Camping';
 import ContactUs from './pages/ContactUs';
+import ClassicYalaSafari from './pages/ClassicYalaSafari';
 import CultureHistoryHospitality from './pages/CultureHistoryHospitality'
 import EcoTent from './pages/EcoTent';
 import Foodstuff from './pages/Foodstuff';
@@ -50,6 +51,7 @@ export default function App() {
         <Route path="/blog" element={<Blog />} />
         <Route path="/camping" element={<Camping />} />
         <Route path="/contact" element={<ContactUs />} />
+        <Route path="/Classic-yala-safari" element={<ClassicYalaSafari />} />
         <Route path="/culture-history-hospitality" element={<CultureHistoryHospitality />} />
         <Route path="/luxury-eco-tent" element={<EcoTent />} />
         <Route path="/foodstuff" element={<Foodstuff />} />

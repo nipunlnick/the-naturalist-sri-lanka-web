@@ -13,7 +13,7 @@ import historicalTravelersImg from '../images/HistoricalTravelers.png';
 
 const imageData = [
     { id: 1, title: 'CAMPING IN YALA', subtitle: 'FEBRUARY 1, 2015', src: campingInYalaImg, link: '/camping' },
-    { id: 2, title: 'ISLAND WIDE SAFARI', subtitle: 'FEBRUARY 1, 2015', src: islandWideSafariImg, link: '/safari' },
+    { id: 2, title: 'ISLAND WIDE SAFARI', subtitle: 'FEBRUARY 1, 2015', src: islandWideSafariImg, link: '/classic-yala-safari' },
     { id: 3, title: 'NATURALIST TOURS', subtitle: 'FEBRUARY 1, 2015', src: naturalistToursImg, link: '/naturalist-tours' },
     { id: 4, title: 'FOOD CULTURE & EXPERIENCE', subtitle: 'FEBRUARY 1, 2015', src: foodCultureExperienceImg, link: '/foodstuff' },
     { id: 5, title: 'CULTURE, HISTORY & HOSPITALITY', subtitle: 'FEBRUARY 1, 2015', src: cultureHistoryHospitalityImg, link: '/culture-history-hospitality' },

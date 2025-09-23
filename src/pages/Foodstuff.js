@@ -45,7 +45,7 @@ function Foodstuff() {
 
                             <div className="important-note">
                                 <p>
-                                    <strong>Please let us know what type of food experience you are expecting, so we could provide you a greater service.</strong>
+                                    <strong>Please let us know what type of food experience you are expecting, so we could provide you a greater service. </strong>
                                     Also, please let us know if you/your party has any dietary restrictions or allergies.
                                     As a green company, we do not provide printed menu cards!
                                 </p>
