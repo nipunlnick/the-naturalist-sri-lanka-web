@@ -4,7 +4,8 @@ import '../App.css';
 import Hero from '../components/Hero';
 import CommentForm from '../components/CommentForm';
 
-import ratesBg from '../images/45.jpg';
+import ratesBg from '../images/CampingInYala.png';
+import tnslLogo from '../images/tnslLogo.png';
 
 function Rates() {
     return (
@@ -20,22 +21,24 @@ function Rates() {
 
                     <div className="content-section">
                         <div className="text-content">
-                            <h3>Book our Yala Campsite</h3>
-                            <p>
-                                Book Now: Instant Confirmation available through Agoda or use <strong>Booking.com</strong>
-                            </p>
-                        </div>
-                    </div>
-
-                    <div className="content-section">
-                        <div className="text-content">
                             <h3>CAMP SITE RATES</h3>
                             <p>
                                 Rates are quoted per person per night and are inclusive of accommodation,
                                 three meals, and VAT at 11%. Rates exclude transfers, beverages, items of
                                 a personal nature and gate entry fees which are subject to change.
                             </p>
+                        </div>
+                        <div className="image-content">
+                            <img
+                                src={tnslLogo}
+                                alt="The Naturalist Sri Lanka Logo"
+                                className="page-image"
+                            />
+                        </div>
+                    </div>
 
+                    <div className="content-section">
+                        <div className="text-content">
                             <div className="rates-table">
                                 <table>
                                     <thead>
@@ -93,11 +96,6 @@ function Rates() {
                             </p>
                         </div>
 
-                        <div className="image-placeholder">
-                            <div className="image-content">
-                                <span>Custom Tour Options</span>
-                            </div>
-                        </div>
                     </div>
 
                     <div className="content-section contact-info">

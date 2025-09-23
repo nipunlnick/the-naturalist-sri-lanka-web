@@ -58,7 +58,7 @@ export default function App() {
         <Route path="/safari" element={<Safari />} />
         <Route path="/tours" element={<Tours />} />
         <Route path="/why-naturalist" element={<WhyNaturalist />} />
-        <Route path="/wild-sri-lanka-tours" element={<WildSLTour />} />
+        <Route path="/wild-sri-lanka-tour" element={<WildSLTour />} />
 
         <Route path="/blog/dusky-arch-of-heaven" element={<DuskyArchOfHeaven />} />
         <Route path="/blog/kingdom-among-the-hills" element={<KingdomAmongTheHills />} />
