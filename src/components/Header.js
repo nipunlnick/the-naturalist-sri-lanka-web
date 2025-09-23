@@ -41,6 +41,7 @@ const Header = () => {
                         <li><Link to="/foodstuff" onClick={closeMenu}>Foodstuff</Link></li>
                         <li><Link to="/why" onClick={closeMenu}>Why Naturalist</Link></li>
                         <li><Link to="/gallery" onClick={closeMenu}>Gallery</Link></li>
+                        <li><Link to="/blog" onClick={closeMenu}>Blog</Link></li>
                         <li><Link to="/Rates" onClick={closeMenu}>Rates</Link></li>
                         <li><Link to="/contact" onClick={closeMenu}>Contact Us</Link></li>
                     </ul>

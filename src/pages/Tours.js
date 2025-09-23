@@ -22,7 +22,7 @@ function Tours() {
                     backgroundImage={toursBg}
                 />
 
-                <div className="gap-2  ">
+                <div className="container">
 
                     <div className="image-content">
                         <img
@@ -56,12 +56,6 @@ function Tours() {
                         <img
                             src={toursSix}
                             alt='toursSix'
-                            className="page-image"
-                        />
-                    </div>
-                    <div className="image-content">
-                        <img
-                            src={toursOne}
                             className="page-image"
                         />
                     </div>

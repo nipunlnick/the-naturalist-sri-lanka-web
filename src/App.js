@@ -9,19 +9,23 @@ import BirdWatching from './pages/BirdWatching';
 import Blog from "./pages/Blog";
 import Camping from './pages/Camping';
 import ContactUs from './pages/ContactUs';
+import CultureHistoryHospitality from './pages/CultureHistoryHospitality'
 import EcoTent from './pages/EcoTent';
 import Foodstuff from './pages/Foodstuff';
 import Footer from './components/Footer';
 import Gallery from './pages/Gallery';
 import Header from './components/Header'
+import HistoricalTravelers from './pages/HistoricalTravelers'
 import Home from './pages/Home';
 import LocalCulture from './pages/LocalCulture';
+import NaturalistTours from './pages/NaturalistTours'
 import NightSafari from './pages/NightSafari';
 import PhotoTours from './pages/PhotoTours';
 import Rates from './pages/Rates';
 import Relax from './pages/Relax';
 import Safari from './pages/Safari';
 import Tours from './pages/Tours';
+import VillageLifeAgriculture from './pages/VillageLifeAgriculture'
 import WhyNaturalist from './pages/WhyNaturalist';
 import WildSLTour from './pages/WildSLTour';
 
@@ -46,17 +50,21 @@ export default function App() {
         <Route path="/blog" element={<Blog />} />
         <Route path="/camping" element={<Camping />} />
         <Route path="/contact" element={<ContactUs />} />
+        <Route path="/culture-history-hospitality" element={<CultureHistoryHospitality />} />
         <Route path="/luxury-eco-tent" element={<EcoTent />} />
         <Route path="/foodstuff" element={<Foodstuff />} />
         <Route path="/gallery" element={<Gallery />} />
+        <Route path="/historical-travelers" element={<HistoricalTravelers />} />
         <Route path="/" element={<Home />} />
         <Route path="/local-culture-tours" element={<LocalCulture />} />
+        <Route path="/naturalist-tours" element={<NaturalistTours />} />
         <Route path="/night-safari" element={<NightSafari />} />
         <Route path="/photo-tours" element={<PhotoTours />} />
         <Route path="/rates" element={<Rates />} />
         <Route path="/relax" element={<Relax />} />
         <Route path="/safari" element={<Safari />} />
         <Route path="/tours" element={<Tours />} />
+        <Route path="/village-life-agriculture" element={<VillageLifeAgriculture />} />
         <Route path="/why-naturalist" element={<WhyNaturalist />} />
         <Route path="/wild-sri-lanka-tour" element={<WildSLTour />} />
 
