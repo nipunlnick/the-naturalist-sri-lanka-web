@@ -26,7 +26,8 @@ import Rates from './pages/Rates';
 import Relax from './pages/Relax';
 import Safari from './pages/Safari';
 import Tours from './pages/Tours';
-import VillageLifeAgriculture from './pages/VillageLifeAgriculture'
+import VillageLifeAgriculture from './pages/VillageLifeAgriculture';
+import Vision from './pages/Vision'
 import WhyNaturalist from './pages/WhyNaturalist';
 import WildSLTour from './pages/WildSLTour';
 
@@ -67,6 +68,7 @@ export default function App() {
         <Route path="/safari" element={<Safari />} />
         <Route path="/tours" element={<Tours />} />
         <Route path="/village-life-agriculture" element={<VillageLifeAgriculture />} />
+        <Route path="/vision" element={<Vision />} />
         <Route path="/why-naturalist" element={<WhyNaturalist />} />
         <Route path="/wild-sri-lanka-tour" element={<WildSLTour />} />
 

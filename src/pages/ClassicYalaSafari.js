@@ -10,7 +10,7 @@ function ClassicYalaSafari() {
         <div className="ClassicYalaSafari-page">
             <main className="main-content">
                 <Hero
-                    title="AGRO TOURISM"
+                    title="CLASSIC YALA SAFARI"
                     subtitle=" "
                     backgroundImage={ClassicYalaSafariBg}
                 />

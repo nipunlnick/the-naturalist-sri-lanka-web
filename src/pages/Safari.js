@@ -5,7 +5,7 @@ import Hero from '../components/Hero';
 import CommentForm from '../components/CommentForm';
 import { FaLeaf, FaBinoculars, FaCampground, FaLandmark, FaMoon, FaCamera, FaGlobeAsia } from 'react-icons/fa';
 
-import safariBg from '../images/42937.jpg';
+import safariBg from '../images/NaturalistTours.png';
 
 function Safari() {
     const safariActivities = [

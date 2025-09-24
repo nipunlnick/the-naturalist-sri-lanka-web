@@ -39,7 +39,7 @@ const Header = () => {
                         <li><Link to="/safari" onClick={closeMenu}>Safari</Link></li>
                         <li><Link to="/tours" onClick={closeMenu}>Tours</Link></li>
                         <li><Link to="/foodstuff" onClick={closeMenu}>Foodstuff</Link></li>
-                        <li><Link to="/why" onClick={closeMenu}>Why Naturalist</Link></li>
+                        <li><Link to="/why-naturalist" onClick={closeMenu}>Why Naturalist</Link></li>
                         <li><Link to="/gallery" onClick={closeMenu}>Gallery</Link></li>
                         <li><Link to="/blog" onClick={closeMenu}>Blog</Link></li>
                         <li><Link to="/Rates" onClick={closeMenu}>Rates</Link></li>

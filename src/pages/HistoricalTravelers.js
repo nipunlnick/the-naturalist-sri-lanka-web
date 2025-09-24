@@ -1,41 +1,47 @@
-// src/pages/AgroTourism.js
+// src/pages/HistoricalTravelers.js
 import '../App.css';
+import { useNavigate } from 'react-router-dom';
 import Hero from '../components/Hero';
 import CommentForm from '../components/CommentForm';
 
-import agroTourismBg from '../images/agroTourism.png';
+import historicalTravelersBg from '../images/HistoricalTravelers.png';
 
-function AgroTourism() {
+function HistoricalTravelers() {
+    const navigate = useNavigate();
+
     return (
-        <div className="AgroTourism-page">
+        <div className="HistoricalTravelers-page">
             <main className="main-content">
                 <Hero
-                    title="AGRO TOURISM"
-                    subtitle="Don’t miss farming, local gastronomy, and the customs peculiar to the island."
-                    backgroundImage={agroTourismBg}
+                    title="Historical Travelers"
+                    subtitle=" "
+                    backgroundImage={historicalTravelersBg}
                 />
                 <div className="container">
 
                     <div className="content-section">
                         <div className="text-content">
                             <p>
-                                Don’t miss farming, local gastronomy, and the customs peculiar to the island. Agriculture on Sri Lankan land
-                                dates back to more than 28,000 years. The famous King Mahasammatha Manu (28,000 years BC) was a
-                                farmer. Stemming from that time agricultural practices in the island is fascinating. Especially you will
-                                encounter some indigenous varieties of tropical seeds and plants endemic to the country.
-                            </p>
-                            <p>
-                                Engaging with year-long traditional farming activities is a lot of fun. Ever thought to spend the night in the
-                                open air, under the starry nights on a farm?
+                                Explore our blog for insightful articles written by historic travellers from all over
+                                the world!
                             </p>
                         </div>
                     </div>
 
+                    <div className="content-section">
+                        <button
+                            className="back-button"
+                            onClick={() => navigate('/blog')}
+                        >
+                            Blog
+                        </button>
+                    </div>
+
                     <CommentForm />
                 </div>
-            </main>
-        </div>
+            </main >
+        </div >
     );
 }
 
-export default AgroTourism;
+export default HistoricalTravelers;

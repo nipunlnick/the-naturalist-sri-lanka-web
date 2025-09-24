@@ -4,7 +4,7 @@ import '../App.css';
 import Hero from '../components/Hero';
 import CommentForm from '../components/CommentForm';
 
-// import localCultureBg from '../images/2147683139.jpg';
+import localCultureBg from '../images/CultureHistoryHospitality.png';
 
 function LocalCulture() {
     return (
@@ -12,8 +12,8 @@ function LocalCulture() {
             <main className="main-content">
                 <Hero
                     title="LOCAL CULTURE TOURS"
-                // subtitle="Immerse yourself in the rich cultural heritage of Sri Lanka"
-                // backgroundImage={localCultureBg}
+                    subtitle=" "
+                    backgroundImage={localCultureBg}
                 />
                 <div className="container">
 

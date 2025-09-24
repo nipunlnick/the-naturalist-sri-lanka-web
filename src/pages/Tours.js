@@ -4,7 +4,7 @@ import '../App.css';
 import Hero from '../components/Hero';
 import CommentForm from '../components/CommentForm';
 
-import toursBg from '../images/2147683139.jpg';
+import toursBg from '../images/WildSLTour.png';
 import toursOne from '../images/tour1.png'
 import toursTwo from '../images/tour2.png'
 import toursThree from '../images/tour3.png'

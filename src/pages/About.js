@@ -3,7 +3,7 @@
 import '../App.css';
 import Hero from '../components/Hero';
 
-import aboutBg from '../images/45.jpg';
+import aboutBg from '../images/CampingInYala.png';
 
 function About() {
     return (

@@ -87,7 +87,7 @@ function NightSafari() {
                                     <h4>Nightjar Call</h4>
                                     <p>Listen to the distinctive churring sound of the Nightjar</p>
                                     <button
-                                        className="download-btn"
+                                        className="back-button"
                                         onClick={() => handleDownload('nightjar-call.mp3')}
                                     >
                                         Download MP3
@@ -98,7 +98,7 @@ function NightSafari() {
                                     <h4>Brown Fish Owl Call</h4>
                                     <p>Hear the deep, resonant call of the Brown Fish Owl</p>
                                     <button
-                                        className="download-btn"
+                                        className="back-button"
                                         onClick={() => handleDownload('brown-fish-owl-call.mp3')}
                                     >
                                         Download MP3

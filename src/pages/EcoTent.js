@@ -3,7 +3,7 @@ import '../App.css';
 import Hero from '../components/Hero';
 import CommentForm from '../components/CommentForm';
 
-// import ecoTentBg from '../images/2147683139.jpg';
+import ecoTentBg from '../images/CampingInYala.png';
 
 function EcoTent() {
     return (
@@ -11,8 +11,8 @@ function EcoTent() {
             <main className="main-content">
                 <Hero
                     title="LUXURY ELITE ECO-TENT"
-                // subtitle="Our most exclusive accommodation option, blending luxury with nature"
-                // backgroundImage={ecoTentBg}
+                    subtitle=" "
+                    backgroundImage={ecoTentBg}
                 />
                 <div className="container">
 

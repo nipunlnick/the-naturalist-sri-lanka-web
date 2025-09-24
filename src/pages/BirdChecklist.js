@@ -3,7 +3,7 @@ import '../App.css';
 import Hero from '../components/Hero';
 import CommentForm from '../components/CommentForm';
 
-import birdsChecklistBg from '../images/2147683139.jpg';
+import birdsChecklistBg from '../images/nightJar.png';
 
 function BirdsChecklist() {
     return (
@@ -11,7 +11,7 @@ function BirdsChecklist() {
             <main className="main-content">
                 <Hero
                     title="CHECKLIST OF BIRDS AROUND THE CAMP"
-                    subtitle="Discover the diverse avian species that inhabit the areas surrounding our camp"
+                    subtitle=" "
                     backgroundImage={birdsChecklistBg}
                 />
                 <div className="container">

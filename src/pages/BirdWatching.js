@@ -1,18 +1,21 @@
 // src/pages/BirdWatching.js
 import '../App.css';
+import { useNavigate } from 'react-router-dom';
 import Hero from '../components/Hero';
 import CommentForm from '../components/CommentForm';
 
-// import birdWatchingBg from '../images/2147683139.jpg';
+import birdWatchingBg from '../images/nightJar.png';
 
 function BirdWatching() {
+    const navigate = useNavigate();
+
     return (
         <div className="BirdWatching-page">
             <main className="main-content">
                 <Hero
                     title="BIRD WATCHING"
-                // subtitle="Discover the incredible diversity of Sri Lanka's avifauna"
-                // backgroundImage={birdWatchingBg}
+                    subtitle=" "
+                    backgroundImage={birdWatchingBg}
                 />
                 <div className="container">
 
@@ -28,9 +31,12 @@ function BirdWatching() {
                     </div>
 
                     <div className="content-section">
-                        <div className="cta-section">
-                            <a href="/birds-checklist" className="cta-button">Bird Watching Checklist</a>
-                        </div>
+                        <button
+                            className="back-button"
+                            onClick={() => navigate('/birds-checklist')}
+                        >
+                            Bird Watching Checklist
+                        </button>
                     </div>
 
                     <CommentForm />

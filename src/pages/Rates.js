@@ -98,12 +98,12 @@ function Rates() {
 
                     </div>
 
-                    <div className="content-section contact-info">
+                    <div className="content-section">
                         <div className="text-content">
-                            <h3>Contact Information</h3>
-                            <p>
-                                Email: <a href="mailto:manager@tnsl.org">manager@tnsl.org</a><br />
-                                Phone: +94 773 410 410
+                            <p className="contact-info">
+                                Please ask your travel agent for more information:<br />
+                                E: manager@tnsl.org<br />
+                                T: +94 773 410 410
                             </p>
                         </div>
                     </div>
