@@ -1,18 +1,18 @@
-// src/pages/AgroTourism.js
+// src/pages/NaturalistTours.js
 import '../App.css';
 import Hero from '../components/Hero';
 import CommentForm from '../components/CommentForm';
 
-import agroTourismBg from '../images/agroTourism.png';
+import NaturalistToursBg from '../images/NaturalistTours.png';
 
-function AgroTourism() {
+function NaturalistTours() {
     return (
-        <div className="AgroTourism-page">
+        <div className="NaturalistTours-page">
             <main className="main-content">
                 <Hero
-                    title="AGRO TOURISM"
-                    subtitle="Don’t miss farming, local gastronomy, and the customs peculiar to the island."
-                    backgroundImage={agroTourismBg}
+                    title="Naturalist Tours"
+                    subtitle=" "
+                    backgroundImage={NaturalistToursBg}
                 />
                 <div className="container">
 
@@ -38,4 +38,4 @@ function AgroTourism() {
     );
 }
 
-export default AgroTourism;
+export default NaturalistTours;
